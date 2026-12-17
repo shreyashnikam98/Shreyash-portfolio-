@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+body,
+input,
+textarea {
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+.signature,
+.skill-orb b,
+.about-visual span {
+  font-family: 'Space Grotesk', Arial, sans-serif;
+}
+
+nav,
+.nav-cta,
+.button,
+.availability,
+.visual-note,
+.project-info a,
+.top {
+  font-size: 13px;
+}
+
+.intro,
+.about-copy,
+.muted,
+.project-info > p:not(.eyebrow),
+.education-cards p,
+.contact-content > p:not(.eyebrow) {
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.timeline-row h3,
+.project-info h3,
+.education-cards h3 {
+  font-size: 22px;
+}
+
+@media (max-width: 800px) {
+  .intro,
+  .about-copy,
+  .muted,
+  .project-info > p:not(.eyebrow),
+  .education-cards p,
+  .contact-content > p:not(.eyebrow) {
+    font-size: 15px;
+  }
+}
+
+.eyebrow,
+.section-index,
+.date,
+.timeline-no,
+code,
+footer span,
+.photo-label,
+.nav-cta,
+.button,
+.availability,
+.visual-note,
+.stack-caption,
+.skill-orb span,
+.skill-orb small,
+.skill-list b,
+.project-image strong,
+.project-info a,
+.education-cards span,
+.contact-image > span,
+.success,
+footer div,
+.top {
+  font-family: 'JetBrains Mono', monospace;
+}
